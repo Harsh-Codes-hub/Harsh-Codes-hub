@@ -82,13 +82,13 @@ Just ask me first --- **availability matters**.
 
 ## 📫 How to reach me
 
-- **Github →** https://github.com/Harsh-Codes-hub
-- **Email →** https://harshgajrani23@gmail.com
-- **Discord →** https://discord.gg/VYnfAeBzHf
-- **Pinterest →** https://in.pinterest.com/Frag3098/
-- **Instagram →** https://www.instagram.com/harsh_gajrani23/
-- **Twitter / X →** https://x.com/HarshCodeshub
-- **Linkedin →** https://www.linkedin.com/in/harsh-gajrani-045888319/
+- [GitHub](https://github.com/Harsh-Codes-hub)
+- [Email](mailto:harshgajrani23@gmail.com)
+- [Discord](https://discord.gg/VYnfAeBzHf)
+- [Pinterest](https://in.pinterest.com/Frag3098/)
+- [Instagram](https://www.instagram.com/harsh_gajrani23/)
+- [Twitter / X](https://x.com/HarshCodeshub)
+- [LinkedIn](https://www.linkedin.com/in/harsh-gajrani-045888319/)
 
 _(links coming soon for future community or platforms)_
 
