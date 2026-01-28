@@ -6,7 +6,7 @@ Web or game --- if it moves, reacts, or feels real, I'm interested.
 
 ---
 
-## Currently working on
+## 🔭 Currently working on
 
 Right now I'm deep into **Godot game dev**, making my **first platformer** just to get the real taste of game development.
 
