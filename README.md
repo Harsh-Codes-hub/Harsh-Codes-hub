@@ -88,7 +88,6 @@ Just ask me first --- **availability matters**.
 - [Pinterest](https://in.pinterest.com/Frag3098/)
 - [Instagram](https://www.instagram.com/harsh_gajrani23/)
 - [Twitter / X](https://x.com/HarshCodeshub)
-- [LinkedIn](https://www.linkedin.com/in/harsh-gajrani-045888319/)
 
 _(links coming soon for future community or platforms)_
 
